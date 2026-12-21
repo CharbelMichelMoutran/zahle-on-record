@@ -50,3 +50,11 @@ supabase/.branches/
 
 # private data backups (never in git)
 /backups/
+
+# personal photos and source files kept in the repo root (never in git)
+/*.jpg
+/*.jpeg
+/*.png
+/*.pdf
+/photo
+/money-claude/
