@@ -11,7 +11,8 @@
     "backup:reports": "node --env-file=.env.local scripts/backup-reports.ts",
     "render:hillshade": "node scripts/render-hillshade.ts",
     "render:landing": "node scripts/render-landing-map.ts",
-    "render:logo": "node scripts/render-logo.ts"
+    "render:logo": "node scripts/render-logo.ts",
+    "test": "node --conditions=react-server --import ./tests/register.mjs --test tests/*.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.12.0",
