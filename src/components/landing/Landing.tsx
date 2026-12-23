@@ -66,9 +66,12 @@ function Hero() {
       <HeroArabic />
       <p className="lp-label lp-fade">{HERO.kicker}</p>
       <h1 className="lp-hero-title">
+        {/* The spaces between lines keep the title readable as one sentence for screen readers and link previews. */}
         {HERO.lines.map((l, i) => (
-          <span key={l} className="lp-line">
-            <span style={{ animationDelay: `${i * 80}ms` }}>{l}</span>
+          <span key={l}>
+            <span className="lp-line">
+              <span style={{ animationDelay: `${i * 80}ms` }}>{l}</span>
+            </span>{" "}
           </span>
         ))}
         <span className="lp-line">

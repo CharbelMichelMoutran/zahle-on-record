@@ -40,7 +40,7 @@ export const SITUATION = {
   facts: [
     { value: "4", unit: "", text: "building collapses in Lebanon in the first five weeks of 2026.", source: 1 },
     { value: "16,000", unit: "+", text: "buildings across Lebanon estimated to be at risk of collapse.", source: 3 },
-    { value: "7.4", unit: "M", text: "the 1759 earthquake that ruined the Bekaa, Zahle's valley. The faults are still there.", source: 5 },
+    { value: "7.4", unit: "", text: "magnitude of the 1759 earthquake that ruined the Bekaa, Zahle's valley. The faults are still there.", source: 5 },
   ],
   body: [
     "Some of the buildings that fell in Tripoli were not on any risk list. There was no money to inspect them in detail.",

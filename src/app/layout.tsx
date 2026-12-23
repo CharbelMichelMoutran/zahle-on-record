@@ -14,8 +14,18 @@ const editorial = Instrument_Serif({ variable: "--nf-instrument", subsets: ["lat
 const amiri = Amiri({ variable: "--nf-amiri", subsets: ["arabic"], weight: "700", preload: false });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://zahleonrecord.org"),
   title: "Zahle on Record",
   description: "A shared record of every building in Zahle, Lebanon, and an earthquake safety check that Red Cross volunteers can run with Claude.",
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Zahle on Record",
+    title: "Zahle on Record: every building in Zahle, inspected",
+    description: "A shared record of every building in Zahle, Lebanon, and an earthquake safety check that Red Cross volunteers can run with Claude.",
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Zahle on Record: every building in Zahle, inspected." }],
+  },
+  twitter: { card: "summary_large_image", images: ["/og.jpg"] },
 };
 
 export const viewport: Viewport = {
